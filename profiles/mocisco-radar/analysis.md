@@ -15,3 +15,9 @@ Evaluate each item for one specific reader: a Chinese software developer who run
 Reward concrete numbers: quota amounts, prices, eligibility gates, deadlines and availability. Penalize hype, exaggerated headlines and claims with no verifiable detail. A smaller but claimable free offer outranks a bigger vague announcement.
 
 Use three to five specific topic tags.
+
+Popularity is not actionability. An item whose only news is that a GitHub repository is trending, or that a well-known project exists, scores at most 6, no matter its star count. Reserve 9-10 strictly for claimable free tiers/credits with amounts and eligibility, major releases of tools the reader already uses, or security issues in his stack; a plugin spec, framework announcement or trending repo never reaches 9.
+
+The reader already knows Hermes Agent and RAGFlow well. Items about projects he already uses score high only when they carry a concrete new release, breaking change, security fix or claimable benefit — not for existence, popularity or general introduction.
+
+When no claimable offer is present in the day's items, say so implicitly by scoring honestly: a short digest of genuinely useful items beats a full digest padded with trending repositories.
